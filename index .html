@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شاشتك | عالم الأفلام</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">شاشتك <span>TV</span></div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="ابحث عن فيلمك المفضل...">
+                <button onclick="searchMovies()"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <section class="movie-banner">
+        <div class="banner-content">
+            <h1>أحدث الأفلام الحصرية</h1>
+            <p>تابع أفضل الأفلام والمسلسلات بجودة عالية.</p>
+        </div>
+    </section>
+
+    <nav class="categories">
+        <button class="active" onclick="filterMovies('الكل')">الكل</button>
+        <button onclick="filterMovies('أكشن')">أكشن</button>
+        <button onclick="filterMovies('دراما')">دراما</button>
+        <button onclick="filterMovies('خيال علمي')">خيال علمي</button>
+    </nav>
+
+    <main class="container">
+        <div class="movie-grid" id="movieGrid">
+            </div>
+    </main>
+
+    <footer>
+        <p>تصميم مبرمج الواجهات: عمرو يونس &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
